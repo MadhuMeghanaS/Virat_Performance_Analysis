@@ -2,7 +2,7 @@
 
 A comprehensive Power BI dashboard analyzing the performance and statistics of Virat Kohli.
 
-## 📊 Dashboard Preview
+## Dashboard Preview
 
 <details>
   <summary>Virat Kohli Performance Analysis Dashboard</summary>
@@ -12,13 +12,13 @@ A comprehensive Power BI dashboard analyzing the performance and statistics of V
 
 </details>
 
-## 📁 Files Included
+## Files Included
 
 - **`ViratKohli_Performance_Analysis.pbix`**: The main Power BI project file containing the data model, DAX measures, and visualizations.
 - **`Source.csv`**: The raw dataset used for the analysis.
 - **`Dashboard.png`**: A screenshot of the final dashboard layout.
 
-## 🚀 How to Use
+## How to Use
 
 1. Ensure you have [Power BI Desktop](https://powerbi.microsoft.com/desktop/) installed on your machine.
 2. Clone this repository or download the files.
