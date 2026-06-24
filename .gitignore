@@ -1,0 +1,3 @@
+# Power BI temporary and backup files
+*.pbixBackup
+~*.pbix
